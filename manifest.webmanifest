@@ -1,0 +1,22 @@
+{
+  "name": "Reyansh's PhuQuco Companion",
+  "short_name": "Reyansh PQ",
+  "description": "Phu Quoc travel companion for Reyansh and Virangi.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFFBF2",
+  "theme_color": "#0D9488",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
